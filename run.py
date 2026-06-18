@@ -1,6 +1,3 @@
-# run.py
-import AZPM
+import Aizen_Password_Manager
 
-if __name__ == "__main__":
-    AZPM.main()
-    
+Aizen_Password_Manager.PasswordManager().run()
