@@ -1,4 +1,4 @@
-# 🛡️ Aizen Vault (AZPM)
+# 🛡️ Aizen Password Manager (AZPM)
 
 > **"Fortress-grade security for your digital credentials."**
 
@@ -29,7 +29,7 @@ Follow these steps to quickly install and run Aizen Vault on your machine (Termu
 Open your terminal and run:
 ```bash
 pkg update && pkg install clang python git
-pip install pycryptodome cython
+pip install pycryptodome cython colorama pyfiglet
 git clone https://github.com/Aizen-404/Password_Manager
 cd Password_Manager && python run.py
 
